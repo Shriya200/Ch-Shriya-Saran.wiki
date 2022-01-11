@@ -1,4 +1,4 @@
-# Welcome to the Ch-Shriya-Saran wiki!
+# STUDENT INFORMATION
 ## Name : Ch. Shriya Saran
 ### Address : House number - 52, Aarcee colony, Gadag road, Hubli
 ### Roll No - 1623
